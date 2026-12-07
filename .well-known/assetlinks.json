@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.sahilmis_akasa.twa",
+        "sha256_cert_fingerprints": ["5A:85:D9:57:FE:F6:43:6B:78:69:A9:5C:3F:98:54:A2:54:0F:B3:D6:55:34:52:9C:CD:28:3B:32:83:B8:F4:30"]
+      }
+    }]
